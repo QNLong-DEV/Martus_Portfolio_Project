@@ -1,0 +1,15 @@
+.skill_panel {
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.skill_tags_panel {
+    padding-left: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
