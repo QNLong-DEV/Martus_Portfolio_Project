@@ -1,0 +1,99 @@
+.navbar_main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #16213E;
+    padding: 30px;
+    font-family: "Poppins", sans-serif;
+}
+
+.navbar_logo {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.navbar_logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.navbar_logo h3 {
+    font-size: 32px;
+    font-weight: bold;
+
+    background: linear-gradient(90deg,
+            #00ffff,
+            white);
+
+    background-size: 400% 100%;
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    animation: gradientMove 6s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 400%;
+    }
+
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav_links li {
+    list-style: none;
+}
+
+.nav_item {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    transition: 0.5s;
+}
+
+.nav_item:hover {
+    text-decoration: none;
+    color: aqua;
+    font-weight: bold;
+    padding: 10px;
+    transform: scale(1.1);
+}
+
+.download_cv_btn {
+    padding: 10px;
+    margin-left: 120px;
+    color: white;
+    background-color: #16213E;
+    border: white solid 1px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 1px rgb(141, 140, 140);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: 0.5s;
+}
+
+.download_cv_btn:hover {
+    padding: 10px;
+    margin-left: 120px;
+    color: white;
+    background-color: #16213E;
+    border: white solid 1px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 1px rgb(141, 140, 140);
+    transform: scale(1.1);
+}

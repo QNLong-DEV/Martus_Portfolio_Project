@@ -2,9 +2,10 @@ import { useState } from "react";
 import Sidebar_Components from "./components/sidebarComponent/Sidebar_components";
 import closeIcon from "./assets/close.png";
 import openIcon from "./assets/open.png";
+import Main_body from "./components/main_body_components/main_body";
 
 function Layout() {
-    const [isOpen, setIsOpen] = useState(true);
+    const [isOpen, setIsOpen] = useState(false);
 
     return (
         <>
@@ -23,7 +24,7 @@ function Layout() {
                 </div>
 
                 <div className="main_layout">
-                    {/* Các nội dung chính của website ở đây */}
+                    <Main_body />
                 </div>
             </div>
         </>
