@@ -8,17 +8,39 @@ import angularIcon from "../../../assets/angular_icon.png"
 import nodeIcon from "../../../assets/node_icon.png"
 import javaIcon from "../../../assets/java_icon.png"
 import mongodbIcon from "../../../assets/mongodb_icon.png";
+import { TypeAnimation } from "react-type-animation";
 function Introduction() {
 
     return (
         <div className="introduction_body">
             <div className="body_left">
-                <p className="i_am_p">Hello, I am . . . . . </p>
+                <TypeAnimation
+                    sequence={["Hello, I am . . . . .", 2000, "わたしは . . . . .", 2000, "Tôi là . . . . ."]}
+                    wrapper="p"
+                    speed={50}
+                    repeat={Infinity}
+                    className="i_am_p"
+                />
                 <div>
                     <h2 className="first_name">QUÁCH</h2>
                     <h2 className="last_name">NGỌC LONG</h2>
                 </div>
-                <p className="last_year_student_p">Last year Software Engineering student</p>
+                <TypeAnimation
+                    sequence={[
+                        "Last year Software Engineering student",
+                        2000,
+                        "Frontend Developer",
+                        2000,
+                        "Java Developer",
+                        2000,
+                        "React Developer",
+                        2000,
+                    ]}
+                    wrapper="p"
+                    speed={50}
+                    repeat={Infinity}
+                    className="last_year_student_p"
+                />
                 <p className="somedescrip_p">
                     Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perferendis, animi ullam hic possimus numquam quae alias fuga delectus doloribus dolores deleniti, eos quaerat, repellendus eveniet debitis ea quasi quidem adipisci.
                 </p>
@@ -26,10 +48,10 @@ function Introduction() {
                     <a href="https://www.facebook.com/long.quach.330/" target="_blank">
                         <img src="src\assets\facebook_white.png" alt="" className="social_logo" />
                     </a>
-                    <a href="https://www.facebook.com/long.quach.330/" target="_blank">
+                    <a href="https://www.instagram.com/martus.qu/" target="_blank">
                         <img src="src\assets\instagram_white.png" alt="" className="social_logo" />
                     </a>
-                    <a href="https://www.facebook.com/long.quach.330/" target="_blank">
+                    <a href="https://www.linkedin.com/in/ng%E1%BB%8Dc-long-qu%C3%A1ch-3aa73130b/" target="_blank">
                         <img src="src\assets\linkedin_white.png" alt="" className="social_logo" />
                     </a>
                 </div>

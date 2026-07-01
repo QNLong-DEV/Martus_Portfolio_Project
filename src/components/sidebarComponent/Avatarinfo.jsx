@@ -19,13 +19,13 @@ function Avatarinfo() {
             </div>
             <div className="social_logo_panel">
                 <a href="https://www.facebook.com/long.quach.330/" target="_blank">
-                    <img src="src\assets\facebook.png" alt="" className="social_logo" />
+                    <img src="src\assets\facebook_white.png" alt="" className="social_logo" />
                 </a>
-                <a href="https://www.facebook.com/long.quach.330/" target="_blank">
-                    <img src="src\assets\instagram.png" alt="" className="social_logo" />
+                <a href="https://www.instagram.com/martus.qu/" target="_blank">
+                    <img src="src\assets\instagram_white.png" alt="" className="social_logo" />
                 </a>
-                <a href="https://www.facebook.com/long.quach.330/" target="_blank">
-                    <img src="src\assets\linkedin.png" alt="" className="social_logo" />
+                <a href="https://www.linkedin.com/in/ng%E1%BB%8Dc-long-qu%C3%A1ch-3aa73130b/" target="_blank">
+                    <img src="src\assets\linkedin_white.png" alt="" className="social_logo" />
                 </a>
             </div>
         </div >

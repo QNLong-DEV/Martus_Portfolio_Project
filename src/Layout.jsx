@@ -3,13 +3,14 @@ import Sidebar_Components from "./components/sidebarComponent/Sidebar_components
 import closeIcon from "./assets/close.png";
 import openIcon from "./assets/open.png";
 import Main_body from "./components/main_body_components/main_body";
-
+import CursorLight from "./utils/CursorLight"
 function Layout() {
     const [isOpen, setIsOpen] = useState(false);
 
     return (
         <>
             <div className="all_layout">
+                <CursorLight />
                 <div className={`side_layout ${isOpen ? "open" : "close"}`}>
                     <Sidebar_Components />
                     <button

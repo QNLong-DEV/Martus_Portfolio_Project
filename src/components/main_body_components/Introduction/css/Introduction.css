@@ -34,8 +34,12 @@
 }
 
 .i_am_p {
-    font-size: 25px;
-    font-family: "Fira Code", monospace;
+    padding-top: 10px;
+    font-size: 23px;
+    font-family:
+        "Noto Sans JP",
+        "Poppins",
+        sans-serif;
     color: #16e0ff;
 }
 

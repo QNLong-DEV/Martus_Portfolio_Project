@@ -3,6 +3,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
+  cursor: none !important;
 }
 
 .all_layout {
@@ -12,6 +13,8 @@
   min-height: 100vh;
   overflow-x: hidden;
   background-color: #0a0a1a;
+  z-index: 1;
+
 }
 
 .side_layout {
