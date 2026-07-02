@@ -49,14 +49,13 @@ function Detail() {
             <div className="detail_right">
                 <div className="title_pnl">
                     <p className="light_title">--</p>
-                    <h3 className="title_p">About me</h3>
+                    <h3 className="title_p">Skills</h3>
                 </div>
                 <div className="timeline">
                     <div className="timeline-item">
                         <div className="timeline-dot"></div>
                         <div className="timeline-content">
-                            <p className="about_me_content">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, similique iure! Enim maiores quam deleniti non ullam, tenetur modi quaerat, nesciunt obcaecati eum saepe magni provident deserunt similique sapiente corporis? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Exercitationem, quisquam neque error aliquam necessitatibus accusamus aut, ipsam suscipit quibusdam, odit alias dolores repellendus rerum veniam porro itaque. Rem, voluptatum quia?</p>
-                            {/* <div className="skills">
+                            <div className="skills">
                                 <div className="Language_pnl">
                                     <p className="skill_title">Language</p>
                                     <ul className="detail_item">
@@ -77,7 +76,7 @@ function Detail() {
                                         <li><h4>Version Control: </h4><p>Github</p></li>
                                     </ul>
                                 </div>
-                            </div> */}
+                            </div>
                         </div>
                     </div>
                 </div>

@@ -42,7 +42,7 @@ function Introduction() {
                     className="last_year_student_p"
                 />
                 <p className="somedescrip_p">
-                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perferendis, animi ullam hic possimus numquam quae alias fuga delectus doloribus dolores deleniti, eos quaerat, repellendus eveniet debitis ea quasi quidem adipisci.
+                    I am a final-year Software Engineering student with a strong passion for Frontend Development. My long-term goal is to become a professional Frontend Software Engineer. Currently, I am focused on improving my technical skills, learning modern technologies, and gaining practical experience to continuously enhance my expertise and deliver high-quality user experiences.
                 </p>
                 <div className="social_info">
                     <a href="https://www.facebook.com/long.quach.330/" target="_blank">

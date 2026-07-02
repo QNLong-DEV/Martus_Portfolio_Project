@@ -1,0 +1,111 @@
+.project_pnl {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    background-color: #16213E;
+    margin-left: 50px;
+    opacity: 0;
+    transform: translateX(-120px);
+    transition: opacity 0.8s ease, transform 1.2s ease;
+    width: 100%;
+    padding: 50px;
+}
+
+.project_pnl.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.project_pnl p,
+h3 {
+    color: white;
+}
+
+.pnl_left {
+    padding-left: 80px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 80%;
+    height: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+
+.titl {
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.35),
+        0 0 15px rgba(0, 217, 255, 0.6);
+}
+
+.project_img {
+    width: 700px;
+    object-fit: cover;
+    border-radius: 80px;
+    padding: 30px;
+}
+
+.pnl_right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.right_btn {
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    color: #00d9ff;
+    border: 1px solid #00d9ff;
+    background: #0a0a1a;
+    cursor: pointer;
+    margin-left: 40px;
+    /* Hiệu ứng */
+    transition: all .2s ease;
+    box-shadow:
+        0 6px 0 #0085a3,
+        0 8px 15px rgba(0, 217, 255, 0.3);
+}
+
+.right_btn:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 8px 0 #0085a3,
+        0 12px 20px rgba(0, 217, 255, 0.45);
+}
+
+.right_btn:active {
+    transform: translateY(6px);
+    box-shadow:
+        0 0 0 #0085a3,
+        0 2px 8px rgba(0, 217, 255, 0.2);
+}
+
+.pnl_right {
+    display: flex;
+    flex-direction: column;
+}
+
+.fearture_list {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fearture_list li {
+    list-style: none;
+    padding-left: 100px;
+}
+
+.tech_list {
+    display: flex;
+    gap: 10px;
+}
+
+.tech_list p {
+    padding: 5px;
+    border: #00d9ff solid 1px;
+}
