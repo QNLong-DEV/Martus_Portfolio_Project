@@ -10,7 +10,7 @@ Personal portfolio website of **Quách Ngọc Long**, a final-year Software Engi
   </a>
 </p>
 
-## Screenshots
+<!-- ## Screenshots
 
 <table>
   <tr>
@@ -18,12 +18,12 @@ Personal portfolio website of **Quách Ngọc Long**, a final-year Software Engi
       <img src="docs/screenshots/about.webp" alt="About me section" /><br />
       <sub><b>About me</b> – story, quick facts &amp; soft skills</sub>
     </td>
-    <!-- <td width="50%" align="center">
+    <td width="50%" align="center">
       <img src="docs/screenshots/projects.webp" alt="Projects section" /><br />
       <sub><b>Projects</b> – parallax tilt cards with role, stack &amp; links</sub>
-    </td> -->
+    </td>
   </tr>
-  <!-- <tr>
+  <tr>
     <td width="50%" align="center">
       <img src="docs/screenshots/skills.webp" alt="Skills and education section" /><br />
       <sub><b>Skills &amp; Education</b> – timeline layout</sub>
@@ -32,15 +32,15 @@ Personal portfolio website of **Quách Ngọc Long**, a final-year Software Engi
       <img src="docs/screenshots/contact.webp" alt="Contact section" /><br />
       <sub><b>Contact</b> – form with custom validation</sub>
     </td>
-  </tr> -->
-</table>
+  </tr>
+</table> -->
 
-<details>
+<!-- <details>
   <summary><b>📱 Mobile view</b></summary>
   <p align="center">
     <img src="docs/screenshots/mobile.webp" alt="Mobile view" width="320" />
   </p>
-</details>
+</details> -->
 
 ## Features
 
