@@ -2,16 +2,53 @@
 
 Personal portfolio website of **Quách Ngọc Long**, a final-year Software Engineering student at IUH building full-stack web apps with ReactJS and Java Spring Boot.
 
-🔗 **Live demo:** _coming soon_
+🔗 **Live demo:** https://qnlong-dev.github.io/Martus_Portfolio_Project/
 
-<!-- TODO: thêm ảnh chụp màn hình, ví dụ: ![Screenshot](docs/screenshot.png) -->
+<p align="center">
+  <a href="https://qnlong-dev.github.io/Martus_Portfolio_Project/">
+    <img src="docs/screenshots/hero.webp" alt="Portfolio home page" width="100%" />
+  </a>
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/about.webp" alt="About me section" /><br />
+      <sub><b>About me</b> – story, quick facts &amp; soft skills</sub>
+    </td>
+    <!-- <td width="50%" align="center">
+      <img src="docs/screenshots/projects.webp" alt="Projects section" /><br />
+      <sub><b>Projects</b> – parallax tilt cards with role, stack &amp; links</sub>
+    </td> -->
+  </tr>
+  <!-- <tr>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/skills.webp" alt="Skills and education section" /><br />
+      <sub><b>Skills &amp; Education</b> – timeline layout</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/screenshots/contact.webp" alt="Contact section" /><br />
+      <sub><b>Contact</b> – form with custom validation</sub>
+    </td>
+  </tr> -->
+</table>
+
+<details>
+  <summary><b>📱 Mobile view</b></summary>
+  <p align="center">
+    <img src="docs/screenshots/mobile.webp" alt="Mobile view" width="320" />
+  </p>
+</details>
 
 ## Features
 
 - Single-page layout with smooth scrolling and active-section highlighting in the navbar
 - Typing animation, parallax tilt project cards and scroll-reveal effects
 - Profile sidebar drawer (close with `Esc` or by clicking outside)
-- Contact form (Formspree, or falls back to `mailto:`)
+- Contact form with themed inline validation (Formspree, or falls back to `mailto:`)
+- Downloadable CV and automatic deployment to GitHub Pages via GitHub Actions
 - Fully responsive, with a mobile hamburger menu
 - Accessibility: semantic HTML, keyboard focus styles, skip link, respects `prefers-reduced-motion`
 - SEO and Open Graph meta tags
@@ -31,6 +68,11 @@ npm run build     # production build into dist/
 npm run preview   # preview the production build
 npm run lint      # run ESLint
 ```
+
+## Deployment
+
+The site deploys automatically to **GitHub Pages** on every push to `main` (see [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
+The base path is set in `vite.config.js` (`base: "/Martus_Portfolio_Project/"`). Change it if the repository is renamed.
 
 ## Updating content
 
