@@ -1,0 +1,163 @@
+.navbar_main {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9000;
+    height: var(--nav-h);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 0 var(--gutter);
+    background-color: var(--panel);
+}
+
+.navbar_logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.navbar_logo img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.navbar_brand {
+    font-size: clamp(18px, 2.4vw, 32px);
+    font-weight: 700;
+    white-space: nowrap;
+    background: linear-gradient(90deg, #00ffff, white);
+    background-size: 400% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: gradientMove 6s linear infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0%;
+    }
+
+    100% {
+        background-position: 400%;
+    }
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 4vw, 80px);
+}
+
+.nav_links {
+    display: flex;
+    align-items: center;
+    gap: clamp(10px, 2vw, 30px);
+    list-style: none;
+}
+
+.nav_item {
+    display: inline-block;
+    padding: 10px;
+    color: var(--text);
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.nav_item:hover,
+.nav_item.active {
+    color: aqua;
+}
+
+.nav_item:hover {
+    transform: scale(1.1);
+}
+
+.download_cv_btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    color: var(--text);
+    background-color: var(--panel);
+    border: 1px solid var(--text);
+    border-radius: 10px;
+    box-shadow: 3px 3px 1px rgb(141, 140, 140);
+    text-decoration: none;
+    white-space: nowrap;
+    animation: jump 1.5s ease-in-out infinite;
+}
+
+.download_cv_btn:hover {
+    animation-play-state: paused;
+    background-color: #1f2d52;
+}
+
+.nav_toggle {
+    display: none;
+    padding: 8px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text);
+    font-size: 26px;
+    line-height: 0;
+}
+
+/* ===== Mobile / tablet: menu dạng dropdown ===== */
+@media (max-width: 1280px) {
+    .nav_toggle {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: var(--nav-h);
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+        padding: 16px var(--gutter) 24px;
+        background-color: var(--panel);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+        visibility: hidden;
+        opacity: 0;
+        transform: translateY(-10px);
+        transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+    }
+
+    .nav.open {
+        visibility: visible;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .nav_links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+    }
+
+    .nav_item {
+        display: block;
+    }
+
+    .nav_item:hover {
+        transform: none;
+    }
+
+    .download_cv_btn {
+        align-self: flex-start;
+        animation: none;
+    }
+}

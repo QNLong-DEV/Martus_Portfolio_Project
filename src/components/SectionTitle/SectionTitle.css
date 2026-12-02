@@ -1,0 +1,21 @@
+.section_title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.section_title_dash,
+.section_title_text {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.section_title_dash {
+    color: var(--accent);
+}
+
+.section_title_text {
+    color: var(--text);
+}

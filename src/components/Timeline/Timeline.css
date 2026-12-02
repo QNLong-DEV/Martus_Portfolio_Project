@@ -1,0 +1,88 @@
+/* Style timeline dùng chung cho Experience và Background */
+
+.timeline {
+    position: relative;
+    padding-left: 50px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 14px;
+    top: 0;
+    width: 2px;
+    height: 100%;
+    background: rgba(0, 217, 255, 0.2);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: -42px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent-strong);
+    box-shadow:
+        0 0 8px var(--accent-strong),
+        0 0 18px rgba(0, 229, 255, 0.6);
+}
+
+.timeline-content {
+    padding: 25px;
+    border-radius: 14px;
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.timeline-content:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 35px rgba(0, 217, 255, 0.15);
+}
+
+.timeline-date {
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.timeline-heading {
+    margin-bottom: 6px;
+    font-size: clamp(20px, 2.2vw, 26px);
+    line-height: 1.3;
+}
+
+.timeline-sub {
+    margin-bottom: 10px;
+    color: #9e9e9e;
+}
+
+@media (max-width: 600px) {
+    .timeline {
+        padding-left: 36px;
+    }
+
+    .timeline::before {
+        left: 6px;
+    }
+
+    .timeline-dot {
+        left: -36px;
+    }
+
+    .timeline-content {
+        padding: 18px;
+    }
+}

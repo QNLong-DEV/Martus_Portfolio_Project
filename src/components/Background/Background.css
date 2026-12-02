@@ -1,0 +1,111 @@
+.background_section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.background_col {
+    min-width: 0;
+}
+
+.skill_title {
+    margin-bottom: 12px;
+    color: var(--accent);
+    font-size: 20px;
+}
+
+/* ===== Technical skills ===== */
+
+.skill_rows {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.skill_row {
+    display: grid;
+    grid-template-columns: 130px 1fr;
+    gap: 12px;
+}
+
+.skill_row dt {
+    font-weight: 700;
+}
+
+.skill_row dd {
+    color: var(--text-muted);
+}
+
+/* ===== Languages ===== */
+
+.language_list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+}
+
+.language_list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.language_level {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+/* ===== Education ===== */
+
+.gpa span {
+    color: var(--accent);
+}
+
+.edu_highlights {
+    margin-top: 12px;
+    padding-left: 20px;
+    color: var(--text-muted);
+}
+
+/* ===== Certificates ===== */
+
+.cert_list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    list-style: none;
+}
+
+.cert_item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.cert_item svg {
+    margin-top: 4px;
+    color: var(--accent);
+}
+
+.cert_name {
+    font-weight: 600;
+}
+
+.cert_meta {
+    color: var(--text-dim);
+    font-size: 14px;
+}
+
+@media (max-width: 1100px) {
+    .background_section {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 500px) {
+    .skill_row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+}

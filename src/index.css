@@ -1,70 +1,220 @@
-* {
+:root {
+  --bg: #0a0a1a;
+  --surface: #121323;
+  --panel: #16213e;
+  --sidebar: rgb(23, 50, 159);
+  --accent: #00d9ff;
+  --accent-strong: #00e5ff;
+  --accent-shadow: #0085a3;
+  --text: #ffffff;
+  --text-muted: rgba(255, 255, 255, 0.7);
+  --text-dim: rgba(255, 255, 255, 0.55);
+  --border: rgba(255, 255, 255, 0.08);
+  --error: #ff6b9d;
+
+  --nav-h: 84px;
+  --sidebar-w: min(320px, 85vw);
+  --gutter: clamp(16px, 4vw, 60px);
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Khi bấm link #section, chừa chỗ cho navbar cố định */
+  scroll-padding-top: var(--nav-h);
+}
+
+body {
   font-family: "Poppins", sans-serif;
-  cursor: none !important;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
 
-
-.all_layout {
-  display: flex;
-  position: relative;
-  width: 100%;
-  min-height: 100vh;
-  overflow-x: hidden;
-  background-color: #0a0a1a;
+img {
+  display: block;
+  max-width: 100%;
 }
 
+svg {
+  flex-shrink: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Ẩn con trỏ mặc định chỉ trên thiết bị có chuột (CursorLight thay thế) */
+@media (hover: hover) and (pointer: fine) {
+  body.custom-cursor,
+  body.custom-cursor * {
+    cursor: none !important;
+  }
+}
+
+.visually_hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip_link {
+  position: absolute;
+  left: 16px;
+  top: -100px;
+  z-index: 10001;
+  padding: 10px 16px;
+  background: var(--accent);
+  color: var(--bg);
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.skip_link:focus {
+  top: 16px;
+}
+
+/* ===== Layout ===== */
+
+.app_main {
+  padding-top: var(--nav-h);
+}
+
+.section {
+  padding: 60px var(--gutter);
+}
+
+/* ===== Sidebar drawer ===== */
 
 .side_layout {
-  width: 20%;
-  height: 100vh;
-  background-color: rgb(23, 50, 159);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   position: fixed;
-  /* Tạo mốc định vị cho nút đóng/mở */
-  transition: margin-left .3s ease;
+  top: 0;
+  left: 0;
   z-index: 9999;
-  padding-right: 20px;
+  width: var(--sidebar-w);
+  height: 100vh;
+  height: 100dvh;
+  background-color: var(--sidebar);
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
 }
 
-.side_layout.close {
-  margin-left: -20%;
-
-  /* Thu gọn hoàn toàn diện tích chiếm dụng trong Flexbox */
+.side_layout.open {
+  transform: translateX(0);
 }
 
-.main_layout {
-  flex: 1;
-  width: 80%;
-  /* margin-left: 20%; */
-  /* Tự động lấp đầy phần diện tích còn lại (100% khi sidebar đóng) */
-  transition: all .3s ease;
+.sidebar_scroll {
+  height: 100%;
+  overflow-y: auto;
 }
 
 .sidebar_btn {
   position: absolute;
   left: 100%;
-  /* Luôn dính vào mép phải của sidebar */
   top: 40%;
-  border: 0px;
-  background-color: rgb(23, 50, 159);
-  padding: 12px 12px 12px 10px;
-  border-top-right-radius: 30px;
-  border-bottom-right-radius: 30px;
-  cursor: pointer;
-  z-index: 100;
   display: flex;
   align-items: center;
   justify-content: center;
+  border: 0;
+  padding: 12px 12px 12px 10px;
+  background-color: var(--sidebar);
+  color: var(--text);
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
   box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
-  transition: all .3s ease;
+  font-size: 18px;
 }
 
-.sidebar_btn img {
-  width: 16px;
-  height: 16px;
+.sidebar_backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: rgba(0, 0, 0, 0.5);
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.sidebar_backdrop.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* ===== "Scroll for more" ===== */
+
+.scroll_more {
+  position: fixed;
+  right: 24px;
+  bottom: 20px;
+  z-index: 9000;
+  padding: 12px 20px;
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--text);
+  border-radius: 20px;
+  text-decoration: none;
+  animation: jump 1.5s ease-in-out infinite;
+}
+
+@keyframes jump {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@media (max-width: 600px) {
+  .scroll_more {
+    display: none;
+  }
+}
+
+/* Tôn trọng cài đặt "giảm chuyển động" của hệ điều hành */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }

@@ -1,18 +1,76 @@
-# React + Vite
+# Martus Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Personal portfolio website of **Quách Ngọc Long**, a final-year Software Engineering student at IUH building full-stack web apps with ReactJS and Java Spring Boot.
 
-Currently, two official plugins are available:
+🔗 **Live demo:** _coming soon_
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<!-- TODO: thêm ảnh chụp màn hình, ví dụ: ![Screenshot](docs/screenshot.png) -->
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Single-page layout with smooth scrolling and active-section highlighting in the navbar
+- Typing animation, parallax tilt project cards and scroll-reveal effects
+- Profile sidebar drawer (close with `Esc` or by clicking outside)
+- Contact form (Formspree, or falls back to `mailto:`)
+- Fully responsive, with a mobile hamburger menu
+- Accessibility: semantic HTML, keyboard focus styles, skip link, respects `prefers-reduced-motion`
+- SEO and Open Graph meta tags
 
-## Expanding the ESLint configuration
+## Tech stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [React 19](https://react.dev) + [Vite](https://vite.dev)
+- Plain CSS with custom properties (no UI framework)
+- [react-icons](https://react-icons.github.io/react-icons/), [react-type-animation](https://www.npmjs.com/package/react-type-animation), [react-parallax-tilt](https://www.npmjs.com/package/react-parallax-tilt)
 
-project url: https://roadmap.sh/projects/portfolio-website
+## Getting started
+
+```bash
+npm install
+npm run dev       # start dev server at http://localhost:5173
+npm run build     # production build into dist/
+npm run preview   # preview the production build
+npm run lint      # run ESLint
+```
+
+## Updating content
+
+All content lives in `src/data/`, so you don't need to touch the components:
+
+| File | What it contains |
+|---|---|
+| `src/data/profile.js` | Name, role, email, social links, summary, "open to work" badge, education, certificates, languages, CV path, Formspree ID |
+| `src/data/about.js` | "About me" story, quick facts and soft skills |
+| `src/data/experience.js` | Internships / jobs / team projects (section hides itself when empty) |
+| `src/data/skills.js` | Skill icons (sidebar + intro) and grouped technical skills |
+| `src/data/projects.js` | Project cards: image, description, features, tech stack, links |
+
+- **CV:** replace `public/Quach_Ngoc_Long_CV.pdf` (the "Download CV" button links to it; path set in `profile.js`).
+- **Contact form:** create a form at [formspree.io](https://formspree.io) and set `formspreeId` in `profile.js`.
+- **Project images:** add them to `src/assets/` (prefer `.webp`, about 1200px wide) and import them in `projects.js`.
+
+## Project structure
+
+```
+src/
+├── App.jsx              # Page layout: sidebar, navbar, sections, footer
+├── index.css            # Design tokens (CSS variables) and global styles
+├── data/                # Editable content
+├── hooks/               # useInView, useActiveSection, useMediaQuery
+└── components/
+    ├── Navbar/
+    ├── Sidebar/
+    ├── Introduction/
+    ├── AboutMe/         # Story, quick facts, soft skills
+    ├── Projects/        # ProjectsSection + ProjectCard
+    ├── Experience/
+    ├── Background/      # Skills, languages, education, certificates
+    ├── Timeline/        # Shared timeline styles
+    ├── Contact/
+    ├── Footer/
+    ├── SectionTitle/
+    └── CursorLight/
+```
+
+---
+
+Inspired by the [roadmap.sh portfolio website project](https://roadmap.sh/projects/portfolio-website).
